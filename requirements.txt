@@ -1,0 +1,6 @@
+pandas
+numpy
+statsmodels
+duckdb>=2.0
+matplotlib
+scipy
